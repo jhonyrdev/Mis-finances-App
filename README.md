@@ -48,4 +48,4 @@ pnpm preview
 
 Desarrollado por [@jhonyrdev](https://github.com/jhonyrdev).
 
-© <!-- YEAR -->2026 FinanceApp
+© <!-- YEAR -->2027 FinanceApp
